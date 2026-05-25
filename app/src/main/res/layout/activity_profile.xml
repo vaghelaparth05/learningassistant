@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_blue">
+
+    <LinearLayout
+        android:id="@+id/profileRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <Button
+            android:id="@+id/profileBackButton"
+            android:layout_width="70dp"
+            android:layout_height="wrap_content"
+            android:text="←"
+            android:contentDescription="Back"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/button_green" />
+
+        <TextView
+            android:id="@+id/profileNameText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Username"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@color/card_blue"
+            android:padding="18dp"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/profileEmailText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="email@example.com"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="@color/card_blue"
+            android:padding="18dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="15dp" />
+
+        <CheckBox
+            android:id="@+id/notificationsCheckBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Display my important notifications here"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:checked="true"
+            android:layout_marginBottom="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/profileTotalText"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_weight="1"
+                android:text="Total Questions\n0"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:background="@color/card_blue"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:id="@+id/profileCorrectText"
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_weight="1"
+                android:text="Correctly Answered\n0"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:background="@color/card_blue"
+                android:layout_marginStart="6dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/profileWrongText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Incorrect Answers: 0"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="@color/card_blue"
+            android:padding="18dp"
+            android:layout_marginTop="14dp" />
+
+        <TextView
+            android:id="@+id/profilePlanText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Account Plan: Free"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="@color/card_blue"
+            android:padding="18dp"
+            android:layout_marginTop="14dp" />
+
+        <Button
+            android:id="@+id/shareProfileButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share Profile"
+            android:contentDescription="Share Profile"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/button_green"
+            android:layout_marginTop="22dp" />
+
+    </LinearLayout>
+
+</ScrollView>

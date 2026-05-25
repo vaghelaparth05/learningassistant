@@ -19,7 +19,7 @@ interface GeminiCallback {
 }
 
 public class GeminiHelper {
-    private static final String API_KEY = "AIzaSyDCZ7-RHOnNF-p_UJ9ijykDLOlsYitHhEY";
+    private static final String API_KEY = "AIzaSyDikcRdUSgVl6jr6NwfI42dALMDKAgFs_I";
     private static final String URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
     private final OkHttpClient client = new OkHttpClient();
 

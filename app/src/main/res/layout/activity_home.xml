@@ -22,12 +22,13 @@
             android:layout_marginTop="40dp" />
 
         <TextView
+            android:id="@+id/accountTypeText"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="You have 1 task due"
+            android:text="Account: Free"
             android:textSize="16sp"
             android:textColor="#000000"
-            android:layout_marginBottom="20dp" />
+            android:layout_marginBottom="10dp" />
 
         <TextView
             android:id="@+id/taskCard"
@@ -48,6 +49,36 @@
             android:contentDescription="Open Generated Task"
             android:textAllCaps="false"
             android:backgroundTint="@color/button_green" />
+
+        <Button
+            android:id="@+id/profileButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Profile"
+            android:contentDescription="Profile"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/button_green"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/historyButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="History"
+            android:contentDescription="History"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/button_green"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/upgradeButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upgrade Account"
+            android:contentDescription="Upgrade Account"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/button_green"
+            android:layout_marginTop="12dp" />
 
     </LinearLayout>
 
