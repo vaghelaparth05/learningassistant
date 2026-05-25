@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_blue">
+
+    <LinearLayout
+        android:id="@+id/interestsRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your\nInterests"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginTop="40dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select topics you are interested in"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="20dp" />
+
+        <CheckBox
+            android:id="@+id/cbAlgorithms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Algorithms"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+
+        <CheckBox
+            android:id="@+id/cbDataStructures"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data Structures"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+
+        <CheckBox
+            android:id="@+id/cbWebDevelopment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Web Development"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+
+        <CheckBox
+            android:id="@+id/cbTesting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Testing"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+
+        <CheckBox
+            android:id="@+id/cbCyberSecurity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cyber Security"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/interestsNextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Next"
+            android:contentDescription="Next"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/button_green"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
